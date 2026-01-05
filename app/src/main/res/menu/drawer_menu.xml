@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_current" android:title="Currently" />
+    <item android:id="@+id/nav_hourly" android:title="Hourly" />
+    <item android:id="@+id/nav_daily" android:title="Daily" />
+</menu>
